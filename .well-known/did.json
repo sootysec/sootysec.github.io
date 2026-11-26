@@ -1,0 +1,48 @@
+{
+  "id": "did:web:sootysec.github.io",
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    {
+      "@base": "did:web:sootysec.github.io"
+    }
+  ],
+  "service": [
+    {
+      "id": "#linkeddomains",
+      "type": "LinkedDomains",
+      "serviceEndpoint": {
+        "origins": [
+          "https://sootysec.github.io/"
+        ]
+      }
+    },
+    {
+      "id": "#hub",
+      "type": "IdentityHub",
+      "serviceEndpoint": {
+        "instances": [
+          "https://hub.did.msidentity.com/v1.0/03fef6f6-5a2f-4690-bd0f-e29a23ee1315"
+        ]
+      }
+    }
+  ],
+  "verificationMethod": [
+    {
+      "id": "#e323d210d8364a2eace5a436d7945422vcSigningKey-75a9a",
+      "controller": "did:web:sootysec.github.io",
+      "type": "JsonWebKey2020",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "eqYxJzqevI-1pyHgZVJOd6xv2yLX-OZhAHDjSyx2s38",
+        "y": "BSsRGUELRXhZZjIvWeGE56AuH55mYt9ZTECYkIzfYvU"
+      }
+    }
+  ],
+  "authentication": [
+    "#e323d210d8364a2eace5a436d7945422vcSigningKey-75a9a"
+  ],
+  "assertionMethod": [
+    "#e323d210d8364a2eace5a436d7945422vcSigningKey-75a9a"
+  ]
+}
